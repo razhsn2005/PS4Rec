@@ -1,0 +1,6 @@
+PS D:\Temp\PS4Rec> codex
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a27812-6b32-7801-bc73-a91b03b4fb77
+Token usage: total=777,100 input=698,179 (+ 30,726,426 cached) output=78,921 (reasoning 9,246)
+PS D:\Temp\PS4Rec>

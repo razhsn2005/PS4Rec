@@ -1,0 +1,6 @@
+[submodule "third_party/libyuv"]
+	path = third_party/libyuv
+	url = https://chromium.googlesource.com/external/libyuv
+[submodule "third_party/minih264"]
+	path = third_party/minih264
+	url = https://github.com/lieff/minih264

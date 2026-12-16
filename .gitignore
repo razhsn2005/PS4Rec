@@ -1,0 +1,53 @@
+# Build outputs and generated binaries
+/bin/
+/build/
+*.o
+*.obj
+*.a
+*.lib
+*.elf
+*.prx
+*.sprx
+*.self
+*.pkg
+*.exe
+*.dll
+
+# Generated recordings, logs, and test artifacts
+*.mkv
+*.webm
+*.mp4
+*.wav
+*.pcm
+*.log
+/captures/
+/recordings/
+/test-output/
+
+# Local test and emulator state
+/shad/user/
+/shad/cache/
+/shad/savedata/
+*.dmp
+
+# Local configuration and deployment backups
+*.local.ini
+*.user.ini
+*.bak
+*.backup
+ftp-backup-*/
+
+# IDE and operating-system files
+.vs/
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# PowerShell and tool-generated temporary files
+*.tmp
+*.upload
+*.swp
+*.swo
+
